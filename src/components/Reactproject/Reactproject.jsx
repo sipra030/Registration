@@ -10,8 +10,8 @@ const Reactproject = () => {
   const navigate = useNavigate(); // ✅ initialize useNavigate
 
   const handleLogin = () => {
-    // You can add validation logic here if needed
-    navigate('/dashboard'); // ✅ navigate to Dashboard
+    // You can add validation logic here if needed/////
+    navigate('/dashboard'); // ✅ navigate to Dashboard/////
   };
 
   
